@@ -1,3 +1,5 @@
+🌐 **Live Interactive Demo:** [Click here to open OceanCast AI](https://oceancast-ai-hjdaghdbmg6enslk8mqlrb.streamlit.app/)
+
 # 🌊 OceanCast AI
 **Real-Time Hydrodynamic Simulation & Marine Wave Forecasting Framework**
 
